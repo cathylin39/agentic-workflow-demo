@@ -117,8 +117,8 @@ public class Task {
             "id=" + id +
             ", title='" + title + '\'' +
             ", status=" + status +
-            ", assignee=" + assignee_id.toString() +  // NPE if null
-            ", due=" + due_date.trim() +               // NPE if null
+            ", assignee=" + assignee_id +
+            ", due=" + due_date +
             '}';
     }
     
